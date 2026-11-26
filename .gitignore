@@ -1,0 +1,13 @@
+# Excel temporary lock files
+~$*.xlsx
+~$*.xls
+*.tmp
+
+# Operating System files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Temporary extract / scratch files
+extracted_guide.txt
+full_guide_extracted.txt
