@@ -341,5 +341,5 @@ Customer-Segmentation-Analysis/
 
 ## License & Acknowledgments
 
-- **Author:** [Salman Masood](https://github.com/salmanm-11)
+- **Author:** [Salman Mohammed ](https://github.com/salmanm-11)
 - **License:** Released under the [MIT License](LICENSE).
